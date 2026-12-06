@@ -1,5 +1,9 @@
 # ntripclient_G5-P3H
 
+> ⚠️ **このリポジトリは [ntripclient-core](https://github.com/yasunorioi/ntripclient-core) に統合され、archive されました。**
+> 現在の sketch は **[ntripclient-core/examples/g5-p3h](https://github.com/yasunorioi/ntripclient-core/tree/master/examples/g5-p3h)** にあります。
+> この個体の実機知見(USB設定手順・LED配色・Web UI 等)は [docs/receiver-setup.md](https://github.com/yasunorioi/ntripclient-core/blob/master/docs/receiver-setup.md) に集約しました。
+
 **M5Atom Lite を使った、Septentrio mosaic-go G5 P3H rover 向けの最小 NTRIP クライアント。**
 
 NTRIP で拾った RTCM3 補正を Grove UART(3.3V TTL)経由で mosaic の COM1 に流し込み
